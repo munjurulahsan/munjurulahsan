@@ -28,6 +28,14 @@
 | **[ORVÉA](https://github.com/munjurulahsan/orvea)** | AI company website with a robot that follows the cursor | Next.js, TypeScript, GSAP |
 | **[VÆRIN](https://github.com/munjurulahsan/vaerin)** | Cinematic website for a watch brand | Next.js, TypeScript, Tailwind CSS, GSAP |
 | **[Portfolio](https://github.com/munjurulahsan/portfolio)** · [Live](https://munjurulahsan.com) | My personal website | HTML, CSS, JavaScript, GSAP |
+| **Aureline** · [Live](https://fynitekits.com/kits/aureline-overnight-coach-landing-page) | Cinematic landing page for an overnight sleeper coach | Next.js, React |
+| **Aman** · [Live](https://fynitekits.com/kits/aman-rice-traceability-3d-scroll-world) | Rice traceability story in a scroll-driven 3D world | Next.js, React |
+| **Upland** · [Live](https://fynitekits.com/kits/upland-mountain-expedition-3d-terrain) | Mountain expedition website with 3D terrain | Next.js, React |
+| **Nearlee** · [Live](https://fynitekits.com/kits/nearlee-message-journey-scroll-story) | Scroll story of a message from Dhaka to New York | Next.js, React |
+| **Bhor** · [Live](https://fynitekits.com/kits/bhor-tea-brand-website-3d-tea-room) | Tea brand website with a 3D tea room | Next.js, React |
+| **KoduOs** · [Live](https://fynitekits.com/kits/koduos-ai-workforce-platform-website) | AI workforce platform website with a live task board | Next.js, React |
+| **Soferd** · [Live](https://fynitekits.com/kits/soferd-designer-furniture-store) | Designer furniture store with collection pages | Next.js, React |
+| **Bloxie** · [Live](https://fynitekits.com/kits/bloxie-website-builder-landing-page) | Website builder landing page with 3D building blocks | Next.js, React |
 
 ## 🛠️ Skills & Technologies
 
