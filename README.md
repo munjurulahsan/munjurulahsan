@@ -23,11 +23,11 @@
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| **[Aurélis](https://github.com/munjurulahsan/aurelis)** · [Live](https://aurelis-liart.vercel.app) | Concept website for a perfume brand | Next.js, TypeScript, Three.js, Framer Motion |
-| **[AERON ARC](https://github.com/munjurulahsan/aeron-arc)** · [Live](https://aeron-arc.vercel.app) | 12-section landing page for wireless earbuds | Next.js, Tailwind CSS, Lenis |
-| **[ORVÉA](https://github.com/munjurulahsan/orvea)** | AI company website with a robot that follows the cursor | Next.js, TypeScript, GSAP |
-| **[VÆRIN](https://github.com/munjurulahsan/vaerin)** | Cinematic website for a watch brand | Next.js, TypeScript, Tailwind CSS, GSAP |
-| **[Portfolio](https://github.com/munjurulahsan/portfolio)** · [Live](https://munjurulahsan.com) | My personal website | HTML, CSS, JavaScript, GSAP |
+| **Aurélis** · [Live](https://aurelis-liart.vercel.app) | Concept website for a perfume brand | Next.js, TypeScript, Three.js, Framer Motion |
+| **AERON ARC** · [Live](https://aeron-arc.vercel.app) | 12-section landing page for wireless earbuds | Next.js, Tailwind CSS, Lenis |
+| **ORVÉA** · [Live](https://fynitekits.com/kits/orvea-autonomous-robotics-brand-site) | AI company website with a robot that follows the cursor | Next.js, TypeScript, GSAP |
+| **VÆRIN** · [Live](https://fynitekits.com/kits/vaerin-luxury-watchmaker-brand-site) | Cinematic website for a watch brand | Next.js, TypeScript, Tailwind CSS, GSAP |
+| **Portfolio** · [Live](https://munjurulahsan.com) | My personal website | HTML, CSS, JavaScript, GSAP |
 | **Aureline** · [Live](https://fynitekits.com/kits/aureline-overnight-coach-landing-page) | Cinematic landing page for an overnight sleeper coach | Next.js, React |
 | **Aman** · [Live](https://fynitekits.com/kits/aman-rice-traceability-3d-scroll-world) | Rice traceability story in a scroll-driven 3D world | Next.js, React |
 | **Upland** · [Live](https://fynitekits.com/kits/upland-mountain-expedition-3d-terrain) | Mountain expedition website with 3D terrain | Next.js, React |
